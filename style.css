@@ -1,0 +1,108 @@
+body {
+	background-color: royalblue;
+   color: darkviolet;
+   font-family: papyous;
+
+
+}
+
+h1{
+	color: black;
+	font-family: Helvetica;
+	font font-size: 30px;
+   line-height: 1.6;
+   font-weight: bold;
+
+
+}
+
+#profile-picture {
+  width: 100px;             
+  height: 100px;            
+  border-radius: 50%;       
+  object-fit: cover;        
+  border: 5px solid #ff69b4; 
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #fffafc;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+div {
+  background-color: #ffffff;
+  width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px; 
+  }
+
+
+}
+
+.card-white {
+  background-color: white;                
+  border-radius: 6px;                     
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1); 
+  padding: 20px;                          
+  margin: 20px auto;                      
+  max-width: 700px;                       
+  text-align: center;                     
+  transition: all 0.3s ease;              
+}
+
+.card-white:hover {
+  transform: translateY(-5px);            
+  box-shadow: 0px 8px 15px rgba(0,0,0,0.15); 
+}
+
+.img-circle {
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 12px auto;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #e83e8c;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #ff6b81;
+  transform: translateY(-2px);
+}
